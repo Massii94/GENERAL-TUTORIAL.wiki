@@ -40,3 +40,5 @@ https://www.ros.org/reps/rep-0003.html
 sudo apt-get install ros-$ROS_DISTRO-realsense2-camera
 roslaunch realsense2_camera rs_camera.launch
 ```
+useful link:
+https://github.com/IntelRealSense/realsense-ros
