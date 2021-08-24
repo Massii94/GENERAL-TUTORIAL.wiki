@@ -18,3 +18,7 @@ hyp[k] = max(hyp[k], v[1]) # lower limit
 KeyError: 'anchors'", you can try two ways:
 WAY1: comment line 501 in train.py (anchors)
 WAY2: autoanchor will create new anchors if a value is found for hyp['anchors'], overriding any anchor information you specify in your model.yaml. i.e. you can set anchors: 5 to force autoanchor to create 5 new anchors per output layer, replacing the existing anchors. Hyperparameter evolution will evolve you an optimal number of anchors using this parameter.
+
+Notice #4:
+when the optimization finished, start training by new hyperparemeters file:
+"python train.py --img 640 --batch 1 --epochs 3 --data ../CustomDataset/CustomDataset.yaml --weights yolov5s.pt --hyp /runs/evolve/hyp.evolve.yaml --cache"
