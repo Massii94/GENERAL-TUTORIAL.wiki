@@ -25,4 +25,3 @@ when the optimization finished, start training by new hyperparemeters file:
 
 ref:
 https://github.com/ultralytics/yolov5/issues/607
-https://bleepcoder.com/yolov5/694218624/coco-finetuning-evolution
