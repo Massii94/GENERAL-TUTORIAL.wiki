@@ -118,3 +118,8 @@ sudo umount /dev/sdb1
 ```
 python -c "import tensorflow as tf; print(tf.GIT_VERSION, tf.VERSION)"
 ```
+
+20- check cuda version
+```
+nvcc --version
+```
