@@ -39,6 +39,11 @@ https://www.ros.org/reps/rep-0003.html
 ```
 sudo apt-get install ros-$ROS_DISTRO-realsense2-camera
 roslaunch realsense2_camera rs_camera.launch
-```
+
 useful link:
 https://github.com/IntelRealSense/realsense-ros
+```
+8- To change the size of the image released from realsense2 camera when run ros launch
+```
+roslaunch realsense2_camera rs_camera.launch align_depth:=true depth_width:=1280 depth_height:=720 depth_fps:=15 color_width:=1280 color_height:=720 color_fps:=15 
+```
