@@ -24,5 +24,5 @@ when the optimization finished, start training by new hyperparemeters file:
 "python train.py --img 640 --batch 1 --epochs 3 --data ../CustomDataset/CustomDataset.yaml --weights yolov5s.pt --hyp /runs/evolve/hyp.evolve.yaml --cache"
 ```
 ref:
-https://github.com/ultralytics/yolov5/issues/607
+https://github.com/ultralytics/yolov5/issues/607  
 https://bleepcoder.com/yolov5/694218624/coco-finetuning-evolution
