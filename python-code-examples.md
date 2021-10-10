@@ -1,4 +1,4 @@
-# permutation to the indices
+permutation to the indices
 
 ```
 The (2,1,0) in transpose means the permutation to the indices:
