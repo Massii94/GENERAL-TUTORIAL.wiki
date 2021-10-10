@@ -9,3 +9,11 @@ For the CNN, it probably want turn a tensor of shape:
 into:
 [channels, height, width]
 ```
+
+Check pytorch version
+
+```
+python3
+>>>import torch
+>>>torch.__version__
+```
