@@ -141,7 +141,14 @@ set-variable -name DISPLAY -value 172.16.2.155:0.0
 docker run -ti --rm -e DISPLAY=$DISPLAY nvidia/cuda:10.2-devel-ubuntu18.04
 ```
 
-
+nvidia docker start error
+```
+sudo apt install nvidia-docker2:amd64=2.5.0-1 \
+           libnvidia-container-tools:amd64=1.3.3-1 \
+           nvidia-container-runtime:amd64=3.4.2-1 \
+           libnvidia-container1:amd64=1.3.3-1 \
+           nvidia-container-toolkit:amd64=1.4.2-1
+```
 
 references:
 https://github.com/wsargent/docker-cheat-sheet
