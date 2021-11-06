@@ -123,3 +123,8 @@ python -c "import tensorflow as tf; print(tf.GIT_VERSION, tf.VERSION)"
 ```
 nvcc --version
 ```
+
+21- check the list of devices are connected to the system
+```
+dmesg
+```
