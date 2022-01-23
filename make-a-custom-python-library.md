@@ -47,3 +47,54 @@ def haversine(lon1: float, lat1: float, lon2: float, lat2: float) -> float:
     r = 6371 # Radius of earth in kilometers
     return c * r
 ```
+5- Whenever you write any code, it is highly encouraged to also write tests for this code. For testing with Python you can use the libraries pytest and pytest-runner:
+```
+pip3 install pytest==4.4.1
+pip3 install pytest-runner==4.4
+```
+
+6- Let’s create a small test for the haversine function. Copy the following and place it inside the test_myfunctions.py:
+```
+from mypythonlib import myfunctions
+def test_haversine():
+    assert myfunctions.haversine(52.370216, 4.895168, 52.520008,
+    13.404954) == 945793.4375088713
+```
+
+7- Finally, let’s create a setup.py file, that will help us to build the library:
+```
+from setuptools import find_packages, setup
+setup(
+    name='mypythonlib',
+    packages=find_packages(include=['mypythonlib']),
+    version='0.1.0',
+    description='My first Python library',
+    author='Me',
+    license='MIT',
+    install_requires=[],
+    setup_requires=['pytest-runner'],
+    tests_require=['pytest==4.4.1'],
+    test_suite='tests',
+)
+```
+
+8- Running:
+```
+python setup.py pytest
+```
+
+9- Build your library:
+```
+python setup.py bdist_wheel
+```
+
+Your wheel file is stored in the “dist” folder that is now created. You can install your library by using:
+```
+pip install /path/to/wheelfile.whl
+```
+
+Once you have installed your Python library, you can import it using:
+```
+import mypythonlib
+from mypythonlib import myfunctions
+```
