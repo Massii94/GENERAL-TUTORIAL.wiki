@@ -64,17 +64,14 @@ def test_haversine():
 7- Finally, let’s create a setup.py file, that will help us to build the library:
 ```
 from setuptools import find_packages, setup
+from setuptools import find_packages, setup
 setup(
-    name='mypythonlib',
-    packages=find_packages(include=['mypythonlib']),
-    version='0.1.0',
-    description='My first Python library',
-    author='Me',
-    license='MIT',
-    install_requires=[],
-    setup_requires=['pytest-runner'],
-    tests_require=['pytest==4.4.1'],
-    test_suite='tests',
+    name='DatasetConvertor',
+    packages=find_packages(include=['DatasetConvertor']),
+    version='0.1',
+    description='My second Python library',
+    author='Masi',
+    license='NOJAN',
 )
 ```
 
