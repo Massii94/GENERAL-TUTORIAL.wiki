@@ -114,5 +114,8 @@ https://medium.com/analytics-vidhya/how-to-create-a-python-library-7d5aea80cc3f
 
 Notes:
 ```
+your root directory and your library name should be somthing like this:
+datasetconvertorlibrary --> datasetconvertorlib
 
+you should add your desire dependendies in setup.py like the above. make a equirements in your library folder (datasetconvertorlib) and add libraries with their versions to it.
 ```
