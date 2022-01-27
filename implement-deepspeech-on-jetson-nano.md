@@ -23,4 +23,5 @@ python3 mic_vad_streaming_backup.py
 brew install portaudio
 
 python3 mic_vad_streaming_backup.py 
+(model.tflite is proper for jetson nano platform)
 ```
