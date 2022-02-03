@@ -1,4 +1,4 @@
-if you get the error bellow"
+if you get the error bellow:
 ```
 ImportError: /home/jetson/.local/lib/python3.7/site-packages/_dlib_pybind11.cpython-37m-aarch64-linux-gnu.so: undefined symbol: png_riffle_palette_neon
 ```
