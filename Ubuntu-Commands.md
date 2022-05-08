@@ -1,3 +1,5 @@
 remove those images without their matching txt files:
 ```
-for f in *.pn
+cd images
+for f in *.jpg; do [ -f "./${f%.*}.txt" ] || echo rm "$f"; done
+```
