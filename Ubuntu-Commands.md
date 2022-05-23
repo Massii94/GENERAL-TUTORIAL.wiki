@@ -139,3 +139,13 @@ shuf -n 10 -e * | xargs -i cp {} path-to-new-folder
 cd images
 for f in *.png; do [ -f "./${f%.*}.txt" ] || rm "$f"; done
 ```
+
+24-how to get the memory (RAM) information
+```
+free -h
+```
+
+24-how to shut down ubuntu usung keyboard
+```
+sudo shutdown now
+``` 
