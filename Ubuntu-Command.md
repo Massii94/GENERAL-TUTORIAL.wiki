@@ -133,3 +133,9 @@ dmesg
 ```
 shuf -n 10 -e * | xargs -i cp {} path-to-new-folder
 ```
+
+23-remove png files which dn not have text files
+```
+cd images
+for f in *.png; do [ -f "./${f%.*}.txt" ] || rm "$f"; done
+```
