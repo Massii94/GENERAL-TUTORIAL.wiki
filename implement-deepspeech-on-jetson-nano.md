@@ -14,13 +14,10 @@ cd DeepSpeech-examples/mic_vad_streaming/
 
 sudo apt-get install python3-all-dev 
 sudo apt-get install portaudio19-dev
-
 pip3 install pyaudio
-sudo apt-get install python-pyaudio
-python3 mic_vad_streaming_backup.py 
-sudo apt-get install python3-pyaudio
-python3 mic_vad_streaming_backup.py 
-brew install portaudio
+
+(sudo apt-get install python-pyaudio
+brew install portaudio)
 
 python3 mic_vad_streaming_backup.py 
 (model.tflite is proper for jetson nano platform)
