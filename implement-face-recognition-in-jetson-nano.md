@@ -1,6 +1,6 @@
 We did somethings before:
 ```
-we had cmpiled cv_bridge with python2 at first, and when we tried to use python3.7, they had conflicts. So we had to compiled cv_bridge with python3.7 again.
+we had cmpiled cv_bridge with python2 at first, and when we tried to use python3.7, they had conflicts. So we had to compile cv_bridge with python3.7 again.
 we have used 'opencv3.4' now. At first we tried to compile 'opencv3.0', but it did not work.
 To compile 'opencv3.4':
 https://github.com/amin-amani/DataSci/wiki/install-opencv-3.4
