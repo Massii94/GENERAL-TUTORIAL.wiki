@@ -52,8 +52,11 @@ catkin build
 cd cvbridge_workspace/
 source install/setup.bash --extend
 ```
-
-############################
+10- Now, you can run your node. Usefull link:
+```
+https://www.programmersought.com/article/85247550924/
+```
+##################################
 if you get the error bellow:
 ```
 ImportError: /home/jetson/.local/lib/python3.7/site-packages/_dlib_pybind11.cpython-37m-aarch64-linux-gnu.so: undefined symbol: png_riffle_palette_neon
