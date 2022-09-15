@@ -145,7 +145,12 @@ for f in *.png; do [ -f "./${f%.*}.txt" ] || rm "$f"; done
 free -h
 ```
 
-24-how to shut down ubuntu usung keyboard
+25-how to shut down ubuntu usung keyboard
 ```
 sudo shutdown now
 ``` 
+
+26-how to get the duration of audio files in a folder. go insude the folder and type:
+```
+soxi -D * | awk '{SUM += $1} END { printf "%d:%d:%d\n",SUM/3600,SUM%3600/60,SUM%60}'
+```
