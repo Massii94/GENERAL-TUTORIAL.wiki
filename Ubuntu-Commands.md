@@ -154,3 +154,8 @@ sudo shutdown now
 ```
 soxi -D * | awk '{SUM += $1} END { printf "%d:%d:%d\n",SUM/3600,SUM%3600/60,SUM%60}'
 ```
+
+27-how to get the graphics card information:
+```
+lspci | grep VGA
+```
