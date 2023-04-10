@@ -140,9 +140,9 @@ cd images
 for f in *.png; do [ -f "./${f%.*}.txt" ] || rm "$f"; done
 ```
 
-24-move png files which have their text files to another directory
+24-move png files which dn not have text files to another directory
 ```
-for f in *.bmp; do [ -f "./${f%.*}.txt" ] || mv "$f" /home/masi/kernel1/; done
+for f in *.png; do [ -f "./${f%.*}.txt" ] || mv "$f" /home/masi/kernel1/; done
 ```
 
 
