@@ -140,22 +140,28 @@ cd images
 for f in *.png; do [ -f "./${f%.*}.txt" ] || rm "$f"; done
 ```
 
-24-how to get the memory (RAM) information
+24-move png files which have their text files to another directory
+```
+for f in *.bmp; do [ -f "./${f%.*}.txt" ] || mv "$f" /home/masi/kernel1/; done
+```
+
+
+25-how to get the memory (RAM) information
 ```
 free -h
 ```
 
-25-how to shut down ubuntu usung keyboard
+26-how to shut down ubuntu usung keyboard
 ```
 sudo shutdown now
 ``` 
 
-26-how to get the duration of audio files in a folder. go insude the folder and type:
+27-how to get the duration of audio files in a folder. go insude the folder and type:
 ```
 soxi -D * | awk '{SUM += $1} END { printf "%d:%d:%d\n",SUM/3600,SUM%3600/60,SUM%60}'
 ```
 
-27-how to get the graphics card information:
+28-how to get the graphics card information:
 ```
 lspci | grep VGA
 ```
