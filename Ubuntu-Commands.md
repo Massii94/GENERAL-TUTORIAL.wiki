@@ -165,3 +165,8 @@ soxi -D * | awk '{SUM += $1} END { printf "%d:%d:%d\n",SUM/3600,SUM%3600/60,SUM%
 ```
 lspci | grep VGA
 ```
+
+29-how to delete empty text files
+```
+find . -type f -empty -print -delete
+```
