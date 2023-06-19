@@ -170,3 +170,8 @@ lspci | grep VGA
 ```
 find . -type f -empty -print -delete
 ```
+
+3-Replacing spaces in the file names
+```
+for file in *; do mv "$file" $(echo $file | tr ' ' '_') ; done
+```
