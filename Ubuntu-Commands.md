@@ -175,3 +175,13 @@ find . -type f -empty -print -delete
 ```
 for file in *; do mv "$file" $(echo $file | tr ' ' '_') ; done
 ```
+
+31-change IP addres in command-line
+```
+a-Start a terminal session.
+b-Type ifconfig -a at the command prompt.
+c-Type ifconfig ethx xxx.xxx.xxx.xxx netmask xxx.xxx.xxx.xxx, where the xxx.xxx.xxx.xxx values are the values from step [4](https://www.ibm.com/docs/en/P9ESS/p9hby/browser.htm#browser__pcipsetting) for IP address and Subnet mask.
+d-Replace ethx with the interface shown in step [3](https://www.ibm.com/docs/en/power9/0009-ESS?topic=notebook-setting-ip-address-in-linux#setipaddresslinux__ifconfigetha).
+for example: ifconfig eth0 192.168.1.100 netmask 255.255.255.0
+e-Press Enter.
+```
