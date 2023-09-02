@@ -1,5 +1,5 @@
 ```
-raceback (most recent call last):
+Traceback (most recent call last):
   File "trainCodes/train.py", line 110, in <module>
     print("SUMMMMAAAARYYYYYYYYY", summary(model, [(3, 224, 224), (3, 224, 224)]))
   File "/opt/conda/lib/python3.7/site-packages/torchsummary/torchsummary.py", line 72, in summary
@@ -18,6 +18,9 @@ raceback (most recent call last):
     return self._conv_forward(input, self.weight, self.bias)
   File "/opt/conda/lib/python3.7/site-packages/torch/nn/modules/conv.py", line 460, in _conv_forward
     self.padding, self.dilation, self.groups)
+RuntimeError: Input type (torch.cuda.FloatTensor) and weight type (torch.FloatTensor) should be the same
 
+
+solution:
 pip install --upgrade torch-summary
 ```
