@@ -185,3 +185,11 @@ d-Replace ethx with the interface shown in step [3](https://www.ibm.com/docs/en/
 for example: ifconfig eth0 192.168.1.100 netmask 255.255.255.0
 e-Press Enter.
 ```
+
+32- Uninstall any pakage on ubuntu
+```
+sudo apt-get remove --purge {package-name}
+sudo apt-get autoremove
+sudo apt-get autoclean
+sudo apt-get clean
+```
