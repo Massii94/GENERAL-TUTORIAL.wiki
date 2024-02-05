@@ -32,3 +32,4 @@ There are 2 choices for the alternative python3 (providing /usr/bin/python3).
 Press <enter> to keep the current choice[*], or type selection number:
 ```
 6- Respond to the above prompt with the selection number representing the Python version you want to use.
+reference: https://hackersandslackers.com/multiple-python-versions-ubuntu-20-04/
