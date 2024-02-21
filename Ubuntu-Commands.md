@@ -193,3 +193,10 @@ sudo apt-get autoremove
 sudo apt-get autoclean
 sudo apt-get clean
 ```
+
+33- commands to start/stop/restart Nomachine
+```
+/usr/NX/bin/nxserver --start
+/usr/NX/bin/nxserver --stop
+/usr/NX/bin/nxserver —restart
+``` 
