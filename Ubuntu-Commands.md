@@ -200,3 +200,8 @@ sudo apt-get clean
 /usr/NX/bin/nxserver --stop
 /usr/NX/bin/nxserver —restart
 ``` 
+
+34- Replace spaces with "_" in file names in a directory
+```
+for file in *.png; do mv -- "$file" "${file// /_}"; done
+```
