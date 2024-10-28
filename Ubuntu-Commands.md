@@ -205,3 +205,12 @@ sudo apt-get clean
 ```
 for file in *.png; do mv -- "$file" "${file// /_}"; done
 ```
+
+35- To change the directory of second hard (additional hard), for example to create its directory in your home address, do this:
+```
+go to disk
+in your hard click setting button
+click 'edit mount option'
+in 'mount point' part, set your favorite directory
+if it is lock, you have to change the accesses and give your user access using: sudo chown masih addHard/ -R
+```
