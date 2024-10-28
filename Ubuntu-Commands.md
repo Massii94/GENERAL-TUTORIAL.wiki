@@ -206,7 +206,7 @@ sudo apt-get clean
 for file in *.png; do mv -- "$file" "${file// /_}"; done
 ```
 
-35- To change the directory of second hard (additional hard), for example to create its directory in your home address, do this:
+35- To change the directory of second hard (additional hard), for example to create its directory in your home address, do this: (see the image in issue 'add second hard to your favorite directory')
 ```
 go to disk
 in your hard click setting button
