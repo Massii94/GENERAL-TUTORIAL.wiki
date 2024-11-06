@@ -214,3 +214,8 @@ click 'edit mount option'
 in 'mount point' part, set your favorite directory
 if it is lock, you have to change the accesses and give your user access using: sudo chown masih addHard/ -R
 ```
+
+36- if nautilus freezes when you want to search in your files open terminal and write:
+```
+tracker3 reset --filesystem
+```
